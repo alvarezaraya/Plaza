@@ -1,31 +1,15 @@
 {
-  "generado_en": "2026-11-29T22:58:02.668832+00:00",
+  "generado_en": "2026-11-30T18:10:08.393921+00:00",
   "region": "Antofagasta",
-  "total_eventos": 17,
+  "total_eventos": 16,
   "por_fuente": {
-    "CalamaCultural": 5,
+    "CalamaCultural": 4,
     "EsquinaRetornable": 8,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 2,
     "ComediaTicket": 1
   },
   "eventos": [
-    {
-      "fuente": "CalamaCultural",
-      "nombre": "Iv Cumbre Regional De Turismo",
-      "venue": "Plaza De La Cultura De Mejillones",
-      "descripcion": "",
-      "fecha_iso": "2026-11-29",
-      "fecha_texto": "29 de noviembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Mejillones",
-      "imagen_url": "",
-      "url": "https://calamacultural.cl/carteleracultural#iv-cumbre-regional-de-turismo-2026-11-29",
-      "lat": null,
-      "lon": null,
-      "descripcion_extendida": "",
-      "bio_artista": ""
-    },
     {
       "fuente": "CalamaCultural",
       "nombre": "Exposición Día De Todos Los Santos",
