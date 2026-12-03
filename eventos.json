@@ -1,13 +1,13 @@
 {
-  "generado_en": "2026-12-03T06:05:50.109448+00:00",
+  "generado_en": "2026-12-03T18:37:54.072900+00:00",
   "region": "Antofagasta",
-  "total_eventos": 33,
+  "total_eventos": 34,
   "por_fuente": {
     "EsquinaRetornable": 6,
     "CalamaCultural": 21,
     "Ticketplus": 2,
+    "CulturaAntofagasta": 3,
     "PuntoTicket": 1,
-    "CulturaAntofagasta": 2,
     "ComediaTicket": 1
   },
   "eventos": [
@@ -121,6 +121,22 @@
       "url": "https://www.passline.com/eventos/black-christmas-583261",
       "lat": -23.673621,
       "lon": -70.409617,
+      "bio_artista": ""
+    },
+    {
+      "fuente": "CulturaAntofagasta",
+      "nombre": "Suite Cascanueces",
+      "venue": "Corporación Municipal de Cultura",
+      "descripcion": "-También se realizará el tradicional Encendido del Árbol Navideño en la plazoleta del Teatro Municipal Con la llegada de diciembre, la Corporación Cultural de Antofagasta da el vamos oficial a su programación de fin de año con uno de los clásicos más queridos por las familias: “Suite Cascanueces: Ma",
+      "fecha_iso": "2026-12-04",
+      "fecha_texto": "4 de diciembre de 2026",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://culturaantofagasta.cl/wp-content/uploads/2026/12/FOTO-BALLET-CASCANUECES.jpg",
+      "url": "https://culturaantofagasta.cl/2026/12/03/escuela-de-ballet-de-la-corporacion-cultural-de-antofagasta-abre-la-temporada-navidena-con-suite-cascanueces/",
+      "lat": -23.6509,
+      "lon": -70.3975,
+      "descripcion_extendida": "-También se realizará el tradicional Encendido del Árbol Navideño en la plazoleta del Teatro Municipal Con la llegada de diciembre, la Corporación Cultural de Antofagasta da el vamos oficial a su programación de fin de año con uno de los clásicos más queridos por las familias: “Suite Cascanueces: Ma",
       "bio_artista": ""
     },
     {
