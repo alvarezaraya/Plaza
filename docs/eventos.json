@@ -1,13 +1,13 @@
 {
-  "generado_en": "2026-12-09T02:13:38.199598+00:00",
+  "generado_en": "2026-12-09T19:53:22.963083+00:00",
   "region": "Antofagasta",
-  "total_eventos": 30,
+  "total_eventos": 33,
   "por_fuente": {
     "EsquinaRetornable": 8,
     "CalamaCultural": 17,
-    "Ticketplus": 1,
+    "Ticketplus": 3,
     "PuntoTicket": 1,
-    "CulturaAntofagasta": 2,
+    "CulturaAntofagasta": 3,
     "ComediaTicket": 1
   },
   "eventos": [
@@ -25,7 +25,7 @@
       "url": "https://www.passline.com/eventos/la-joya-de-la-familia",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": "The Family Stone es una película estadounidense escrita y dirigida por Thomas Bezucha, estrenada en 2005 y en la que se mezclan comedia y drama. La película narra las desventuras de vacaciones de Navidad de la familia Stone, que vive en un pequeño pueblo de Massachusetts. Todo empieza cuando el hijo mayor lleva a su novia a la casa familiar con la intención de proponerle matrimonio con el anillo de la abuela de la familia."
+      "bio_artista": ""
     },
     {
       "fuente": "EsquinaRetornable",
@@ -41,7 +41,7 @@
       "url": "https://www.passline.com/eventos/el-expreso-polar",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": "The Polar Express es una película animada con captura de movimiento, dirigida por Robert Zemeckis, distribuida por Warner Bros. Pictures y estrenada en 2004. Su trama, basada en el libro infantil El Expreso Polar (1985), de Chris Van Allsburg, trata sobre las aventuras de un grupo de niños a bordo del tren mágico El Expreso Polar para conocer a Papá Noel en el Polo norte durante Nochebuena."
+      "bio_artista": ""
     },
     {
       "fuente": "EsquinaRetornable",
@@ -73,7 +73,7 @@
       "url": "https://www.passline.com/eventos/mi-pobre-angelito-585121",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": "Home Alone es una película de comedia estadounidense de 1990, escrita y producida por John Hughes, dirigida por Chris Columbus y protagonizada por Macaulay Culkin, Joe Pesci, Daniel Stern, Catherine O'Hara, Roberts Blossom, John Heard y John Candy en los papeles principales. La película relata la historia de Kevin (Culkin), un niño de ocho años que debe defender su casa de dos ladrones cuando es olvidado accidentalmente por su familia durante las vacaciones de Navidad."
+      "bio_artista": ""
     },
     {
       "fuente": "CalamaCultural",
@@ -140,8 +140,24 @@
       "bio_artista": ""
     },
     {
+      "fuente": "Ticketplus",
+      "nombre": "Concierto FANTASÍA CORAL",
+      "venue": "Teatro Municipal De Antofagasta",
+      "descripcion": "Concierto FANTASÍA CORAL",
+      "fecha_iso": "2026-12-11",
+      "fecha_texto": "11 de diciembre de 2026",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/3a31111b7f2adee91dfeb6eebc6305ce1af0f5e2.png?1796822143&format=baseline-jpeg&q=65",
+      "url": "https://ticketplus.cl/events/concierto-fantasia-coral",
+      "lat": -23.64636,
+      "lon": -70.396306,
+      "descripcion_extendida": "",
+      "bio_artista": ""
+    },
+    {
       "fuente": "EsquinaRetornable",
-      "nombre": "INTERSTELLA 5555",
+      "nombre": "DAFT PUNK: INTERSTELLA 5555",
       "venue": "Esquina Retornable",
       "descripcion": "Dir. Kazuhisa Takenouchi, Leiji Matsumoto · Cine a la Carta: del libro de sugerencias",
       "descripcion_extendida": "Dir. Kazuhisa Takenouchi, Leiji Matsumoto · Cine a la Carta: del libro de sugerencias",
@@ -153,7 +169,7 @@
       "url": "https://www.passline.com/eventos/interstella-5555",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem is a 2003 anime musical science fiction film. It was written by Daft Punk and Cédric Hervet, produced by Toei Animation, directed by Kazuhisa Takenouchi, and supervised by Leiji Matsumoto. The film tells the story of the abduction and rescue of an extraterrestrial pop band. The film also serves as a visual companion to Discovery, Daft Punk's second studio album."
+      "bio_artista": ""
     },
     {
       "fuente": "EsquinaRetornable",
@@ -281,6 +297,22 @@
       "lat": -22.4563,
       "lon": -68.9295,
       "descripcion_extendida": "",
+      "bio_artista": ""
+    },
+    {
+      "fuente": "Ticketplus",
+      "nombre": "Obra de Teatro JESUCRISTO SUPERSTAR",
+      "venue": "Teatro Municipal De Antofagasta",
+      "descripcion": "Obra de Teatro JESUCRISTO SUPERSTAR",
+      "fecha_iso": "2026-12-17",
+      "fecha_texto": "17 de diciembre de 2026",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/0717cbbf5bef72899bdb2bafafd48974bbf96e5e.jpg?1796828245&format=baseline-jpeg&q=65",
+      "url": "https://ticketplus.cl/events/obra-de-teatro-jesucristo-superstar",
+      "lat": -23.64636,
+      "lon": -70.396306,
+      "descripcion_extendida": "Obra de Teatro JESUCRISTO SUPERSTAR",
       "bio_artista": ""
     },
     {
@@ -441,6 +473,22 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "Compra tu entrada para Comer, Rezar, We!@r, viernes 12 de febrero 2027 al sábado 13 de febrero 2027 en Corporación Municipal de Antofagasta - Antofagasta.",
+      "bio_artista": ""
+    },
+    {
+      "fuente": "CulturaAntofagasta",
+      "nombre": "Cascanueces",
+      "venue": "Corporación Municipal de Cultura",
+      "descripcion": "Corporación Cultural de Antofagasta dio la bienvenida a las fiestas de fin de año con una emotiva jornada en el Teatro Municipal, protagonizada por el talento de los estudiantes de la Escuela de Ballet. Con una sala repleta de público, la Corporación Cultural de Antofagasta celebró la llegada de la ",
+      "fecha_iso": "",
+      "fecha_texto": "",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://culturaantofagasta.cl/wp-content/uploads/2026/12/DSC07584-scaled-e1796842988584.jpg",
+      "url": "https://culturaantofagasta.cl/2026/12/09/antofagasta-recibe-la-navidad-con-la-magia-de-cascanueces-y-el-tradicional-encendido-del-arbol-navideno/",
+      "lat": -23.6509,
+      "lon": -70.3975,
+      "descripcion_extendida": "Corporación Cultural de Antofagasta dio la bienvenida a las fiestas de fin de año con una emotiva jornada en el Teatro Municipal, protagonizada por el talento de los estudiantes de la Escuela de Ballet. Con una sala repleta de público, la Corporación Cultural de Antofagasta celebró la llegada de la ",
       "bio_artista": ""
     },
     {
