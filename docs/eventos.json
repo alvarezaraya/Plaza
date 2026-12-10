@@ -1,9 +1,9 @@
 {
-  "generado_en": "2026-12-09T19:53:22.963083+00:00",
+  "generado_en": "2026-12-10T06:30:46.824925+00:00",
   "region": "Antofagasta",
-  "total_eventos": 33,
+  "total_eventos": 31,
   "por_fuente": {
-    "EsquinaRetornable": 8,
+    "EsquinaRetornable": 6,
     "CalamaCultural": 17,
     "Ticketplus": 3,
     "PuntoTicket": 1,
@@ -11,38 +11,6 @@
     "ComediaTicket": 1
   },
   "eventos": [
-    {
-      "fuente": "EsquinaRetornable",
-      "nombre": "LA JOYA DE LA FAMILIA",
-      "venue": "Esquina Retornable",
-      "descripcion": "Dir. Thomas Bezucha · Especial Navidad: historias para compartir",
-      "descripcion_extendida": "Dir. Thomas Bezucha · Especial Navidad: historias para compartir",
-      "fecha_iso": "2026-12-09",
-      "fecha_texto": "9 de diciembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Antofagasta",
-      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/12/la-joya-de-la-familia-poster.jpg",
-      "url": "https://www.passline.com/eventos/la-joya-de-la-familia",
-      "lat": -23.673621,
-      "lon": -70.409617,
-      "bio_artista": ""
-    },
-    {
-      "fuente": "EsquinaRetornable",
-      "nombre": "EL EXPRESO POLAR",
-      "venue": "Esquina Retornable",
-      "descripcion": "Dir. Robert Zemeckis · Cine a la Carta: del libro de sugerencias",
-      "descripcion_extendida": "Dir. Robert Zemeckis · Cine a la Carta: del libro de sugerencias",
-      "fecha_iso": "2026-12-09",
-      "fecha_texto": "9 de diciembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Antofagasta",
-      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/12/EL-EXPRESO-POLAR-POSTER.jpg",
-      "url": "https://www.passline.com/eventos/el-expreso-polar",
-      "lat": -23.673621,
-      "lon": -70.409617,
-      "bio_artista": ""
-    },
     {
       "fuente": "EsquinaRetornable",
       "nombre": "ALFIE",
@@ -73,7 +41,7 @@
       "url": "https://www.passline.com/eventos/mi-pobre-angelito-585121",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": ""
+      "bio_artista": "Home Alone es una película de comedia estadounidense de 1990, escrita y producida por John Hughes, dirigida por Chris Columbus y protagonizada por Macaulay Culkin, Joe Pesci, Daniel Stern, Catherine O'Hara, Roberts Blossom, John Heard y John Candy en los papeles principales. La película relata la historia de Kevin (Culkin), un niño de ocho años que debe defender su casa de dos ladrones cuando es olvidado accidentalmente por su familia durante las vacaciones de Navidad."
     },
     {
       "fuente": "CalamaCultural",
@@ -152,8 +120,8 @@
       "url": "https://ticketplus.cl/events/concierto-fantasia-coral",
       "lat": -23.64636,
       "lon": -70.396306,
-      "descripcion_extendida": "",
-      "bio_artista": ""
+      "descripcion_extendida": "La Fantasía para piano, solistas, coro y orquesta en do menor, Op. 80, también conocida como Fantasía coral, fue compuesta por Ludwig van Beethoven en 1808.",
+      "bio_artista": "La Fantasía para piano, solistas, coro y orquesta en do menor, Op. 80, también conocida como Fantasía coral, fue compuesta por Ludwig van Beethoven en 1808."
     },
     {
       "fuente": "EsquinaRetornable",
@@ -169,7 +137,7 @@
       "url": "https://www.passline.com/eventos/interstella-5555",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": ""
+      "bio_artista": "Daft Punk fue un dúo francés de música electrónica y rock electrónico formado en 1993 en París por Thomas Bangalter y Guy-Manuel de Homem-Christo. Alcanzaron popularidad a fines de la década de 1990 como parte del movimiento house francés, combinando elementos de la música house con funk, disco, rock y pop. Obtuvieron elogios y éxito comercial y son considerados como uno de los actos más influyentes en la música dance así como de la música pop de los años 2010."
     },
     {
       "fuente": "EsquinaRetornable",
