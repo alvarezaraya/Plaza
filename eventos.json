@@ -1,13 +1,13 @@
 {
-  "generado_en": "2026-12-16T07:51:37.944944+00:00",
+  "generado_en": "2026-12-16T16:39:16.486668+00:00",
   "region": "Antofagasta",
-  "total_eventos": 23,
+  "total_eventos": 24,
   "por_fuente": {
     "EsquinaRetornable": 8,
     "Ticketplus": 1,
     "CalamaCultural": 9,
     "PuntoTicket": 1,
-    "CulturaAntofagasta": 3,
+    "CulturaAntofagasta": 4,
     "ComediaTicket": 1
   },
   "eventos": [
@@ -73,7 +73,7 @@
       "url": "https://www.passline.com/eventos/mi-pobre-angelito-2-perdido-en-nueva-york",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": "Home Alone 2: Lost in New York es una película cómica estadounidense de 1992, secuela de la película de 1990 Home Alone. Al igual que su predecesora, fue dirigida por Chris Columbus, escrita y producida por John Hughes y protagonizada por Macaulay Culkin, Joe Pesci, Daniel Stern, Catherine O'Hara y John Heard, que repiten sus papeles de la primera película, mientras que Tim Curry y Brenda Fricker interpretan a nuevos personajes."
+      "bio_artista": ""
     },
     {
       "fuente": "EsquinaRetornable",
@@ -89,7 +89,7 @@
       "url": "https://www.passline.com/eventos/interstella-5555-587297",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": "Daft Punk fue un dúo francés de música electrónica y rock electrónico formado en 1993 en París por Thomas Bangalter y Guy-Manuel de Homem-Christo. Alcanzaron popularidad a fines de la década de 1990 como parte del movimiento house francés, combinando elementos de la música house con funk, disco, rock y pop. Obtuvieron elogios y éxito comercial y son considerados como uno de los actos más influyentes en la música dance así como de la música pop de los años 2010."
+      "bio_artista": ""
     },
     {
       "fuente": "CalamaCultural",
@@ -313,6 +313,22 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "Compra tu entrada para Comer, Rezar, We!@r, viernes 12 de febrero 2027 al sábado 13 de febrero 2027 en Corporación Municipal de Antofagasta - Antofagasta.",
+      "bio_artista": ""
+    },
+    {
+      "fuente": "CulturaAntofagasta",
+      "nombre": "Orquesta Sinfónica de Antofagasta despidió su temporada 64 con un gran espectáculo coral",
+      "venue": "Corporación Municipal de Cultura",
+      "descripcion": "IX Concierto de la Temporada 2026 contó con la participación de destacados cantantes líricos y solistas nacionales, además del Coro Sinfónico. Con un lleno total en el Teatro Municipal concluyó la “LXIV Temporada Oficial de Conciertos” de la Orquesta Sinfónica de Antofagasta, que este 2026 cumplió 6",
+      "fecha_iso": "",
+      "fecha_texto": "",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://culturaantofagasta.cl/wp-content/uploads/2026/12/FOTO-IX-OSA-2026-ULTIMO-2026-scaled.jpg",
+      "url": "https://culturaantofagasta.cl/2026/12/16/orquesta-sinfonica-de-antofagasta-despidio-su-temporada-64-con-un-gran-espectaculo-coral/",
+      "lat": -23.6509,
+      "lon": -70.3975,
+      "descripcion_extendida": "IX Concierto de la Temporada 2026 contó con la participación de destacados cantantes líricos y solistas nacionales, además del Coro Sinfónico. Con un lleno total en el Teatro Municipal concluyó la “LXIV Temporada Oficial de Conciertos” de la Orquesta Sinfónica de Antofagasta, que este 2026 cumplió 6",
       "bio_artista": ""
     },
     {
