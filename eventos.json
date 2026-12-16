@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-15T13:07:06.981306+00:00",
+  "generado_en": "2026-12-16T01:52:20.287311+00:00",
   "region": "Antofagasta",
   "total_eventos": 23,
   "por_fuente": {
@@ -57,7 +57,7 @@
       "lat": -23.64636,
       "lon": -70.396306,
       "descripcion_extendida": "Obra de Teatro JESUCRISTO SUPERSTAR",
-      "bio_artista": ""
+      "bio_artista": "Jesus Christ Superstar es una ópera rock con música de Andrew Lloyd Webber y letras de Tim Rice, que nació como álbum conceptual en 1970 y un año después dio el salto a los escenarios de Broadway. Adaptado libremente de los Evangelios, el argumento se centra en los últimos siete días de la vida de Jesús de Nazaret, comenzando con los preparativos de su llegada a Jerusalén y finalizando con la crucifixión."
     },
     {
       "fuente": "EsquinaRetornable",
@@ -73,7 +73,7 @@
       "url": "https://www.passline.com/eventos/mi-pobre-angelito-2-perdido-en-nueva-york",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": ""
+      "bio_artista": "Home Alone 2: Lost in New York es una película cómica estadounidense de 1992, secuela de la película de 1990 Home Alone. Al igual que su predecesora, fue dirigida por Chris Columbus, escrita y producida por John Hughes y protagonizada por Macaulay Culkin, Joe Pesci, Daniel Stern, Catherine O'Hara y John Heard, que repiten sus papeles de la primera película, mientras que Tim Curry y Brenda Fricker interpretan a nuevos personajes."
     },
     {
       "fuente": "EsquinaRetornable",
@@ -89,7 +89,7 @@
       "url": "https://www.passline.com/eventos/interstella-5555-587297",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": ""
+      "bio_artista": "Daft Punk fue un dúo francés de música electrónica y rock electrónico formado en 1993 en París por Thomas Bangalter y Guy-Manuel de Homem-Christo. Alcanzaron popularidad a fines de la década de 1990 como parte del movimiento house francés, combinando elementos de la música house con funk, disco, rock y pop. Obtuvieron elogios y éxito comercial y son considerados como uno de los actos más influyentes en la música dance así como de la música pop de los años 2010."
     },
     {
       "fuente": "CalamaCultural",
