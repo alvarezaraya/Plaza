@@ -1,48 +1,16 @@
 {
-  "generado_en": "2026-12-16T23:18:35.563901+00:00",
+  "generado_en": "2026-12-17T12:16:42.056802+00:00",
   "region": "Antofagasta",
-  "total_eventos": 24,
+  "total_eventos": 22,
   "por_fuente": {
-    "EsquinaRetornable": 8,
     "Ticketplus": 1,
+    "EsquinaRetornable": 6,
     "CalamaCultural": 9,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 4,
     "ComediaTicket": 1
   },
   "eventos": [
-    {
-      "fuente": "EsquinaRetornable",
-      "nombre": "SIN LOS SUEGROS",
-      "venue": "Esquina Retornable",
-      "descripcion": "Dir. Seth Gordon · Especial Navidad: historias para compartir",
-      "descripcion_extendida": "Dir. Seth Gordon · Especial Navidad: historias para compartir",
-      "fecha_iso": "2026-12-16",
-      "fecha_texto": "16 de diciembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Antofagasta",
-      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/12/navidad-sin-los-suegros-poster.jpg",
-      "url": "https://www.passline.com/eventos/navidad-sin-los-suegros",
-      "lat": -23.673621,
-      "lon": -70.409617,
-      "bio_artista": ""
-    },
-    {
-      "fuente": "EsquinaRetornable",
-      "nombre": "CUESTIÓN DE TIEMPO",
-      "venue": "Esquina Retornable",
-      "descripcion": "Dir. Richard Curtis · Cine a la Carta: del libro de sugerencias",
-      "descripcion_extendida": "Dir. Richard Curtis · Cine a la Carta: del libro de sugerencias",
-      "fecha_iso": "2026-12-16",
-      "fecha_texto": "16 de diciembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Antofagasta",
-      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/02/cuestiondetiempoweb.jpg",
-      "url": "https://www.passline.com/eventos/cuestion-de-tiempo-587199",
-      "lat": -23.673621,
-      "lon": -70.409617,
-      "bio_artista": ""
-    },
     {
       "fuente": "Ticketplus",
       "nombre": "Obra de Teatro JESUCRISTO SUPERSTAR",
@@ -57,7 +25,7 @@
       "lat": -23.64636,
       "lon": -70.396306,
       "descripcion_extendida": "Obra de Teatro JESUCRISTO SUPERSTAR",
-      "bio_artista": "Jesus Christ Superstar es una ópera rock con música de Andrew Lloyd Webber y letras de Tim Rice, que nació como álbum conceptual en 1970 y un año después dio el salto a los escenarios de Broadway. Adaptado libremente de los Evangelios, el argumento se centra en los últimos siete días de la vida de Jesús de Nazaret, comenzando con los preparativos de su llegada a Jerusalén y finalizando con la crucifixión."
+      "bio_artista": ""
     },
     {
       "fuente": "EsquinaRetornable",
@@ -73,7 +41,7 @@
       "url": "https://www.passline.com/eventos/mi-pobre-angelito-2-perdido-en-nueva-york",
       "lat": -23.673621,
       "lon": -70.409617,
-      "bio_artista": "Home Alone 2: Lost in New York es una película cómica estadounidense de 1992, secuela de la película de 1990 Home Alone. Al igual que su predecesora, fue dirigida por Chris Columbus, escrita y producida por John Hughes y protagonizada por Macaulay Culkin, Joe Pesci, Daniel Stern, Catherine O'Hara y John Heard, que repiten sus papeles de la primera película, mientras que Tim Curry y Brenda Fricker interpretan a nuevos personajes."
+      "bio_artista": ""
     },
     {
       "fuente": "EsquinaRetornable",
