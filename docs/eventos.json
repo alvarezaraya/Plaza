@@ -1,30 +1,15 @@
 {
-  "generado_en": "2026-12-20T20:25:07.975028+00:00",
+  "generado_en": "2026-12-21T14:03:30.402271+00:00",
   "region": "Antofagasta",
   "total_eventos": 12,
   "por_fuente": {
-    "CalamaCultural": 6,
+    "CalamaCultural": 5,
+    "EsquinaRetornable": 1,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 4,
     "ComediaTicket": 1
   },
   "eventos": [
-    {
-      "fuente": "CalamaCultural",
-      "nombre": "Cierre Convocatoria Galería De Arte Pablo Neruda",
-      "venue": "Redes Sociales",
-      "descripcion": "",
-      "fecha_iso": "2026-12-20",
-      "fecha_texto": "20 de diciembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Calama",
-      "imagen_url": "",
-      "url": "https://calamacultural.cl/carteleracultural#cierre-convocatoria-galer-a-de-arte-pablo-neruda-2026-12-20",
-      "lat": -22.4563,
-      "lon": -68.9295,
-      "descripcion_extendida": "",
-      "bio_artista": ""
-    },
     {
       "fuente": "CalamaCultural",
       "nombre": "Tras La Huella De Tomás Paniri Con Chepo Animación",
@@ -56,6 +41,22 @@
       "lon": -68.9295,
       "descripcion_extendida": "",
       "bio_artista": ""
+    },
+    {
+      "fuente": "EsquinaRetornable",
+      "nombre": "EL DESCANSO",
+      "venue": "Esquina Retornable",
+      "descripcion": "Dir. Nancy Meyers · Especial Navidad: historias para compartir",
+      "descripcion_extendida": "Dir. Nancy Meyers · Especial Navidad: historias para compartir",
+      "fecha_iso": "2026-12-23",
+      "fecha_texto": "23 de diciembre de 2026",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/12/el-descanso-poster.jpg",
+      "url": "https://www.passline.com/eventos/el-descanso-589537",
+      "lat": -23.673621,
+      "lon": -70.409617,
+      "bio_artista": "Mission El Descanso, originally Misión San Miguel la Nueva, was a Spanish mission located in what is now Playas de Rosarito Municipality, Baja California. It was the founded by the Dominican missionary Tomás de Ahumada in 1810 in an area long inhabited by the Kumeyaay people. The mission was the penultimate Dominican mission to be founded and the only mission to be founded in what was then the short-lived Spanish province of Baja California."
     },
     {
       "fuente": "CalamaCultural",
@@ -135,7 +136,7 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "IX Concierto de la Temporada 2026 contó con la participación de destacados cantantes líricos y solistas nacionales, además del Coro Sinfónico. Con un lleno total en el Teatro Municipal concluyó la “LXIV Temporada Oficial de Conciertos” de la Orquesta Sinfónica de Antofagasta, que este 2026 cumplió 6",
-      "bio_artista": ""
+      "bio_artista": "Franz Liszt Doborján, Reino de Hungría, Imperio austríaco, 22 de octubre de 1811-Bayreuth, Imperio alemán, 31 de julio de 1886) fue un compositor húngaro romántico, un virtuoso pianista, director de orquesta, profesor de piano, arreglista y seglar franciscano. Su nombre en húngaro era Liszt Ferencz, según el uso moderno Liszt Ferenc, y desde 1859 hasta 1865 fue conocido oficialmente como Franz Ritter von Liszt."
     },
     {
       "fuente": "CulturaAntofagasta",
@@ -151,7 +152,7 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "Corporación Cultural de Antofagasta dio la bienvenida a las fiestas de fin de año con una emotiva jornada en el Teatro Municipal, protagonizada por el talento de los estudiantes de la Escuela de Ballet. Con una sala repleta de público, la Corporación Cultural de Antofagasta celebró la llegada de la ",
-      "bio_artista": ""
+      "bio_artista": "Un cascanueces es un utensilio que fue inventado y diseñado para poder partir nueces. Es una máquina simple, concretamente una palanca de segundo género."
     },
     {
       "fuente": "CulturaAntofagasta",
@@ -167,7 +168,7 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "Unión Árabe resultó ganadora de la elección que estuvo marcada por una jornada que celebró la diversidad cultural. Nazira Henríquez Majluff e Iván Vergara Moreno, candidatos de Unión Árabe, resultaron elegidos como los nuevos flamantes reyes de la XXXIII versión del Festival de Colectividades Extran",
-      "bio_artista": ""
+      "bio_artista": "El teatro, o más específicamente, teatro de la Antigua Grecia, es la cultura teatral que floreció en la antigua Grecia entre 550 a. C. y 220 a. C., época en que las polis griegas comenzaron a caer bajo dominio romano."
     },
     {
       "fuente": "CulturaAntofagasta",
