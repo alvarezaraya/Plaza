@@ -1,12 +1,12 @@
 {
-  "generado_en": "2026-12-21T14:03:30.402271+00:00",
+  "generado_en": "2026-12-21T23:23:01.840095+00:00",
   "region": "Antofagasta",
-  "total_eventos": 12,
+  "total_eventos": 11,
   "por_fuente": {
     "CalamaCultural": 5,
     "EsquinaRetornable": 1,
     "PuntoTicket": 1,
-    "CulturaAntofagasta": 4,
+    "CulturaAntofagasta": 3,
     "ComediaTicket": 1
   },
   "eventos": [
@@ -136,7 +136,7 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "IX Concierto de la Temporada 2026 contó con la participación de destacados cantantes líricos y solistas nacionales, además del Coro Sinfónico. Con un lleno total en el Teatro Municipal concluyó la “LXIV Temporada Oficial de Conciertos” de la Orquesta Sinfónica de Antofagasta, que este 2026 cumplió 6",
-      "bio_artista": "Franz Liszt Doborján, Reino de Hungría, Imperio austríaco, 22 de octubre de 1811-Bayreuth, Imperio alemán, 31 de julio de 1886) fue un compositor húngaro romántico, un virtuoso pianista, director de orquesta, profesor de piano, arreglista y seglar franciscano. Su nombre en húngaro era Liszt Ferencz, según el uso moderno Liszt Ferenc, y desde 1859 hasta 1865 fue conocido oficialmente como Franz Ritter von Liszt."
+      "bio_artista": ""
     },
     {
       "fuente": "CulturaAntofagasta",
@@ -152,7 +152,7 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "Corporación Cultural de Antofagasta dio la bienvenida a las fiestas de fin de año con una emotiva jornada en el Teatro Municipal, protagonizada por el talento de los estudiantes de la Escuela de Ballet. Con una sala repleta de público, la Corporación Cultural de Antofagasta celebró la llegada de la ",
-      "bio_artista": "Un cascanueces es un utensilio que fue inventado y diseñado para poder partir nueces. Es una máquina simple, concretamente una palanca de segundo género."
+      "bio_artista": ""
     },
     {
       "fuente": "CulturaAntofagasta",
@@ -168,22 +168,6 @@
       "lat": -23.6509,
       "lon": -70.3975,
       "descripcion_extendida": "Unión Árabe resultó ganadora de la elección que estuvo marcada por una jornada que celebró la diversidad cultural. Nazira Henríquez Majluff e Iván Vergara Moreno, candidatos de Unión Árabe, resultaron elegidos como los nuevos flamantes reyes de la XXXIII versión del Festival de Colectividades Extran",
-      "bio_artista": "El teatro, o más específicamente, teatro de la Antigua Grecia, es la cultura teatral que floreció en la antigua Grecia entre 550 a. C. y 220 a. C., época en que las polis griegas comenzaron a caer bajo dominio romano."
-    },
-    {
-      "fuente": "CulturaAntofagasta",
-      "nombre": "Multitudinario regreso del Festival de Colectividades Extranjeras tras ocho años de ausencia",
-      "venue": "Corporación Municipal de Cultura",
-      "descripcion": "Tradicional certamen multicultural se realizará hasta el domingo en la explanada del Estadio Regional Calvo y Bascuñán Cientos de antofagastinos se dieron cita, la noche de este viernes, en la explanada del Estadio Regional Calvo y Bascuñán, donde tras ocho años de ausencia fue inaugurada una nueva ",
-      "fecha_iso": "",
-      "fecha_texto": "",
-      "precio_desde_clp": "",
-      "ciudad": "Antofagasta",
-      "imagen_url": "https://culturaantofagasta.cl/wp-content/uploads/2026/11/PHOTO-2026-11-13-20-43-55-scaled.jpg",
-      "url": "https://culturaantofagasta.cl/2026/11/16/multitudinario-regreso-del-festival-de-colectividades-extranjeras-tras-ocho-anos-de-ausencia/",
-      "lat": -23.6509,
-      "lon": -70.3975,
-      "descripcion_extendida": "Tradicional certamen multicultural se realizará hasta el domingo en la explanada del Estadio Regional Calvo y Bascuñán Cientos de antofagastinos se dieron cita, la noche de este viernes, en la explanada del Estadio Regional Calvo y Bascuñán, donde tras ocho años de ausencia fue inaugurada una nueva ",
       "bio_artista": ""
     },
     {
