@@ -1,31 +1,15 @@
 {
-  "generado_en": "2026-12-21T23:23:01.840095+00:00",
+  "generado_en": "2026-12-22T13:23:03.497714+00:00",
   "region": "Antofagasta",
-  "total_eventos": 11,
+  "total_eventos": 10,
   "por_fuente": {
-    "CalamaCultural": 5,
+    "CalamaCultural": 4,
     "EsquinaRetornable": 1,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 3,
     "ComediaTicket": 1
   },
   "eventos": [
-    {
-      "fuente": "CalamaCultural",
-      "nombre": "Tras La Huella De Tomás Paniri Con Chepo Animación",
-      "venue": "Biblioteca Central",
-      "descripcion": "",
-      "fecha_iso": "2026-12-21",
-      "fecha_texto": "21 de diciembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Calama",
-      "imagen_url": "",
-      "url": "https://calamacultural.cl/carteleracultural#tras-la-huella-de-tom-s-paniri-con-chepo-animaci-n-2026-12-21",
-      "lat": -22.4563,
-      "lon": -68.9295,
-      "descripcion_extendida": "",
-      "bio_artista": ""
-    },
     {
       "fuente": "CalamaCultural",
       "nombre": "Tras La Huella De Tomás Paniri Con Chepo Animación",
