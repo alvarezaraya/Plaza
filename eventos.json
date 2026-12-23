@@ -1,10 +1,11 @@
 {
-  "generado_en": "2026-12-23T13:00:46.762124+00:00",
+  "generado_en": "2026-12-23T21:45:24.515529+00:00",
   "region": "Antofagasta",
-  "total_eventos": 9,
+  "total_eventos": 10,
   "por_fuente": {
     "EsquinaRetornable": 1,
     "CalamaCultural": 3,
+    "Ticketplus": 1,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 3,
     "ComediaTicket": 1
@@ -55,6 +56,22 @@
       "url": "https://calamacultural.cl/carteleracultural#certificaci-n-tertulias-literarias-2026-2026-12-29",
       "lat": -22.4563,
       "lon": -68.9295,
+      "descripcion_extendida": "",
+      "bio_artista": ""
+    },
+    {
+      "fuente": "Ticketplus",
+      "nombre": "Obra de teatro LA CONTADORA",
+      "venue": "Teatro Municipal De Antofagasta",
+      "descripcion": "Obra de teatro LA CONTADORA",
+      "fecha_iso": "2026-12-30",
+      "fecha_texto": "30 de diciembre de 2026",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/67ff61fcab3998cfde522e3812733ebdb5c40366.png?1798058923&format=baseline-jpeg&q=65",
+      "url": "https://ticketplus.cl/events/obra-de-teatro-la-contadora",
+      "lat": -23.64636,
+      "lon": -70.396306,
       "descripcion_extendida": "",
       "bio_artista": ""
     },
