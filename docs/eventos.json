@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-25T21:46:07.880668+00:00",
+  "generado_en": "2026-12-26T12:19:36.492640+00:00",
   "region": "Antofagasta",
   "total_eventos": 8,
   "por_fuente": {
@@ -39,8 +39,8 @@
       "url": "https://ticketplus.cl/events/obra-de-teatro-la-contadora",
       "lat": -23.64636,
       "lon": -70.396306,
-      "descripcion_extendida": "La contadora de películas es una novela del escritor chileno Hernán Rivera Letelier, publicada por primera vez el año 2009 y traducida a varios idiomas. Está relatada en primera persona y habla sobre la historia del cine en el Norte de Chile antes de la llegada de la televisión. Ha sido adaptada al teatro tanto en Chile como en Italia También ha sido adaptada al cine, en una película dirigida por Lone Scherfig en 2023, a partir de un guion de Walter Salles, Isabel Coixet y Rafa Russo.",
-      "bio_artista": "La contadora de películas es una novela del escritor chileno Hernán Rivera Letelier, publicada por primera vez el año 2009 y traducida a varios idiomas. Está relatada en primera persona y habla sobre la historia del cine en el Norte de Chile antes de la llegada de la televisión. Ha sido adaptada al teatro tanto en Chile como en Italia También ha sido adaptada al cine, en una película dirigida por Lone Scherfig en 2023, a partir de un guion de Walter Salles, Isabel Coixet y Rafa Russo."
+      "descripcion_extendida": "",
+      "bio_artista": ""
     },
     {
       "fuente": "CalamaCultural",
