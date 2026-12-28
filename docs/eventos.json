@@ -1,10 +1,11 @@
 {
-  "generado_en": "2026-12-27T21:12:19.241555+00:00",
+  "generado_en": "2026-12-28T15:27:19.241514+00:00",
   "region": "Antofagasta",
-  "total_eventos": 8,
+  "total_eventos": 9,
   "por_fuente": {
     "CalamaCultural": 2,
     "Ticketplus": 1,
+    "EsquinaRetornable": 1,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 3,
     "ComediaTicket": 1
@@ -56,6 +57,22 @@
       "lat": -22.4563,
       "lon": -68.9295,
       "descripcion_extendida": "",
+      "bio_artista": ""
+    },
+    {
+      "fuente": "EsquinaRetornable",
+      "nombre": "ESCUCHA ACTIVA: DEPECHE MODE – VIOLATOR",
+      "venue": "Esquina Retornable",
+      "descripcion": "Participa en el sorteo de un vinilo, cortesía de MCVinilos. · Una de las obras más emblemáticas de Depeche Mode, un álbum que combina electrónica, sintetizadores y melodías envolventes en una atmósfera oscura y sofisticada. Con clásicos como Personal Jesus y Enjoy the Silence, consolidó el sonido de la banda y se convirtió en un referente del pop electrónico.",
+      "descripcion_extendida": "Participa en el sorteo de un vinilo, cortesía de MCVinilos. · Una de las obras más emblemáticas de Depeche Mode, un álbum que combina electrónica, sintetizadores y melodías envolventes en una atmósfera oscura y sofisticada. Con clásicos como Personal Jesus y Enjoy the Silence, consolidó el sonido de la banda y se convirtió en un referente del pop electrónico.",
+      "fecha_iso": "2027-01-08",
+      "fecha_texto": "8 de enero de 2027",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/12/ESCUCHA-ACTIVA-DEPECHE-MODE-2027.jpg",
+      "url": "https://www.passline.com/eventos/el-descanso-589537",
+      "lat": -23.673621,
+      "lon": -70.409617,
       "bio_artista": ""
     },
     {
