@@ -1,32 +1,16 @@
 {
-  "generado_en": "2026-12-29T22:34:04.322670+00:00",
+  "generado_en": "2026-12-30T13:35:04.517702+00:00",
   "region": "Antofagasta",
-  "total_eventos": 9,
+  "total_eventos": 8,
   "por_fuente": {
-    "CalamaCultural": 2,
     "Ticketplus": 1,
+    "CalamaCultural": 1,
     "EsquinaRetornable": 1,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 3,
     "ComediaTicket": 1
   },
   "eventos": [
-    {
-      "fuente": "CalamaCultural",
-      "nombre": "Certificación Tertulias Literarias 2026",
-      "venue": "Biblioteca Central",
-      "descripcion": "",
-      "fecha_iso": "2026-12-29",
-      "fecha_texto": "29 de diciembre de 2026",
-      "precio_desde_clp": "",
-      "ciudad": "Calama",
-      "imagen_url": "",
-      "url": "https://calamacultural.cl/carteleracultural#certificaci-n-tertulias-literarias-2026-2026-12-29",
-      "lat": -22.4563,
-      "lon": -68.9295,
-      "descripcion_extendida": "",
-      "bio_artista": ""
-    },
     {
       "fuente": "Ticketplus",
       "nombre": "Obra de teatro LA CONTADORA",
