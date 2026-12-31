@@ -1,9 +1,9 @@
 {
-  "generado_en": "2026-12-31T13:50:20.827295+00:00",
+  "generado_en": "2026-12-31T22:26:22.533974+00:00",
   "region": "Antofagasta",
-  "total_eventos": 6,
+  "total_eventos": 8,
   "por_fuente": {
-    "EsquinaRetornable": 1,
+    "EsquinaRetornable": 3,
     "PuntoTicket": 1,
     "CulturaAntofagasta": 3,
     "ComediaTicket": 1
@@ -20,7 +20,39 @@
       "precio_desde_clp": "",
       "ciudad": "Antofagasta",
       "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/12/ESCUCHA-ACTIVA-DEPECHE-MODE-2027.jpg",
-      "url": "https://www.passline.com/eventos/el-descanso-589537",
+      "url": "https://www.passline.com/eventos/escucha-activa-depeche-mode-violator-1990",
+      "lat": -23.673621,
+      "lon": -70.409617,
+      "bio_artista": ""
+    },
+    {
+      "fuente": "EsquinaRetornable",
+      "nombre": "ANTES DEL AMANECER",
+      "venue": "Esquina Retornable",
+      "descripcion": "Dir. Richard Linklater · Trilogía \"Antes de...\"",
+      "descripcion_extendida": "Dir. Richard Linklater · Trilogía \"Antes de...\"",
+      "fecha_iso": "2027-01-09",
+      "fecha_texto": "9 de enero de 2027",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/02/antesdelamanecerAFICHES-WEB.jpg",
+      "url": "https://www.passline.com/eventos/antes-del-amanecer-591262",
+      "lat": -23.673621,
+      "lon": -70.409617,
+      "bio_artista": ""
+    },
+    {
+      "fuente": "EsquinaRetornable",
+      "nombre": "TIBURÓN",
+      "venue": "Esquina Retornable",
+      "descripcion": "Dir. Steven Spielberg · Miedo Bajo el Sol",
+      "descripcion_extendida": "Dir. Steven Spielberg · Miedo Bajo el Sol",
+      "fecha_iso": "2027-01-09",
+      "fecha_texto": "9 de enero de 2027",
+      "precio_desde_clp": "",
+      "ciudad": "Antofagasta",
+      "imagen_url": "https://esquinaretornable.cl/wp-content/uploads/2026/01/tiburon-AFICHES-WEB.png",
+      "url": "https://www.passline.com/eventos/tiburon-591949",
       "lat": -23.673621,
       "lon": -70.409617,
       "bio_artista": ""
